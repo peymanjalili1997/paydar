@@ -1,0 +1,6 @@
+{
+  "name": "موبایل پایدار | فروشگاه تخصصی گوشی و لوازم جانبی",
+  "description": "فروشگاه اینترنتی موبایل پایدار؛ عرضه مستقیم گوشی‌های پرچمدار و لوازم جانبی اورجینال با گارانتی ۱۸ ماهه، ارسال فوری و پنل کاربری اختصاصی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
